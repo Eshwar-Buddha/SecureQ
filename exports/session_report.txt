@@ -1,0 +1,26 @@
+
+╔══════════════════════════════════════════════╗
+║       SECUREQ Session Report        ║
+╠══════════════════════════════════════════════╣
+║ Total Cycles:        85                      ║
+║ Detection Accuracy:  100.00%                   ║
+║ Avg QSDC Fidelity:   0.0625                  ║
+║ Tamper Detections:   4                       ║
+╠══════════════════════════════════════════════╣
+║ Alert Distribution:                          ║
+║   SAFE:     44                               ║
+║   LOW:      1                                ║
+║   HIGH:     10                               ║
+║   CRITICAL: 30                               ║
+╠══════════════════════════════════════════════╣
+║ WITHOUT PQC + QSDC (monitor-only path)       ║
+║   Cycles: 44                                ║
+║   Avg latency (ms): 210.46                       ║
+╠══════════════════════════════════════════════╣
+║ WITH PQC + QSDC (threat escalation path)     ║
+║   Cycles: 41                                ║
+║   Avg latency (ms): 360.15                       ║
+║   Avg QSDC fidelity (esc. only): 0.1296       ║
+║   Verification matches: 5                          ║
+║   Verification mismatches: 36                    ║
+╚══════════════════════════════════════════════╝

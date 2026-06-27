@@ -1,0 +1,445 @@
+{
+  "created_at": "2026-03-26T04:32:15.604560Z",
+  "benchmark": {},
+  "evidence": {
+    "sample_count": 85,
+    "confusion": {
+      "tn": 44,
+      "fp": 0,
+      "fn": 0,
+      "tp": 41,
+      "matrix": [
+        [
+          44,
+          0
+        ],
+        [
+          0,
+          41
+        ]
+      ]
+    },
+    "accuracy": 1.0,
+    "per_class": {
+      "normal_0": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 44
+      },
+      "attack_1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 41
+      }
+    },
+    "false_positive_rate": 0.0,
+    "threshold_curve": [
+      {
+        "threshold": 0.02,
+        "tpr": 1.0,
+        "precision": 0.4823529411764706,
+        "fp": 44,
+        "fn": 0,
+        "tn": 0,
+        "tp": 41
+      },
+      {
+        "threshold": 0.0617391304347826,
+        "tpr": 1.0,
+        "precision": 0.7884615384615384,
+        "fp": 11,
+        "fn": 0,
+        "tn": 33,
+        "tp": 41
+      },
+      {
+        "threshold": 0.10347826086956521,
+        "tpr": 1.0,
+        "precision": 0.9318181818181818,
+        "fp": 3,
+        "fn": 0,
+        "tn": 41,
+        "tp": 41
+      },
+      {
+        "threshold": 0.1452173913043478,
+        "tpr": 1.0,
+        "precision": 0.9534883720930233,
+        "fp": 2,
+        "fn": 0,
+        "tn": 42,
+        "tp": 41
+      },
+      {
+        "threshold": 0.1869565217391304,
+        "tpr": 1.0,
+        "precision": 0.9534883720930233,
+        "fp": 2,
+        "fn": 0,
+        "tn": 42,
+        "tp": 41
+      },
+      {
+        "threshold": 0.22869565217391302,
+        "tpr": 1.0,
+        "precision": 0.9534883720930233,
+        "fp": 2,
+        "fn": 0,
+        "tn": 42,
+        "tp": 41
+      },
+      {
+        "threshold": 0.27043478260869563,
+        "tpr": 1.0,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "tp": 41
+      },
+      {
+        "threshold": 0.31217391304347825,
+        "tpr": 1.0,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "tp": 41
+      },
+      {
+        "threshold": 0.35391304347826086,
+        "tpr": 1.0,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "tp": 41
+      },
+      {
+        "threshold": 0.39565217391304347,
+        "tpr": 1.0,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "tp": 41
+      },
+      {
+        "threshold": 0.4373913043478261,
+        "tpr": 1.0,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "tp": 41
+      },
+      {
+        "threshold": 0.4791304347826087,
+        "tpr": 1.0,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "tp": 41
+      },
+      {
+        "threshold": 0.5208695652173913,
+        "tpr": 1.0,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "tp": 41
+      },
+      {
+        "threshold": 0.5626086956521739,
+        "tpr": 1.0,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 44,
+        "tp": 41
+      },
+      {
+        "threshold": 0.6043478260869565,
+        "tpr": 0.975609756097561,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 44,
+        "tp": 40
+      },
+      {
+        "threshold": 0.6460869565217391,
+        "tpr": 0.975609756097561,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 44,
+        "tp": 40
+      },
+      {
+        "threshold": 0.6878260869565217,
+        "tpr": 0.9512195121951219,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 44,
+        "tp": 39
+      },
+      {
+        "threshold": 0.7295652173913043,
+        "tpr": 0.926829268292683,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 3,
+        "tn": 44,
+        "tp": 38
+      },
+      {
+        "threshold": 0.7713043478260869,
+        "tpr": 0.8292682926829268,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 7,
+        "tn": 44,
+        "tp": 34
+      },
+      {
+        "threshold": 0.8130434782608695,
+        "tpr": 0.8048780487804879,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 8,
+        "tn": 44,
+        "tp": 33
+      },
+      {
+        "threshold": 0.8547826086956521,
+        "tpr": 0.7804878048780488,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 9,
+        "tn": 44,
+        "tp": 32
+      },
+      {
+        "threshold": 0.8965217391304348,
+        "tpr": 0.7317073170731707,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 11,
+        "tn": 44,
+        "tp": 30
+      },
+      {
+        "threshold": 0.9382608695652174,
+        "tpr": 0.7073170731707317,
+        "precision": 1.0,
+        "fp": 0,
+        "fn": 12,
+        "tn": 44,
+        "tp": 29
+      },
+      {
+        "threshold": 0.98,
+        "tpr": 0.0,
+        "precision": 0.0,
+        "fp": 0,
+        "fn": 41,
+        "tn": 44,
+        "tp": 0
+      }
+    ]
+  },
+  "rubric": {
+    "disclaimer": "Maximum score is decided by judges. This panel inventories application evidence per criterion (10 points each).",
+    "criteria": [
+      {
+        "id": "idea_clarity",
+        "title": "Idea Clarity & Relevance",
+        "max_points": 10,
+        "one_liner": "Net-work threat telemetry triage with policy-driven quantum-secure escalation.",
+        "evidence": [
+          "Problem: classify benign vs attack traffic (NSL-KDD) and respond with the right security path.",
+          "Outcome: SAFE cycles stay on detect-plus-monitor; threats trigger PQC + QSDC + verification.",
+          "Session cycles completed: 85"
+        ],
+        "show_here": [
+          "Overview (path + breakdown)",
+          "Setup (scenario selection)"
+        ]
+      },
+      {
+        "id": "uniqueness",
+        "title": "Uniqueness & Usefulness",
+        "max_points": 10,
+        "one_liner": "Multi-agent orchestration with selective quantum escalation\u2014not always-on crypto.",
+        "evidence": [
+          "Adaptive escalation observed in 48.2% of recorded alerts (non-SAFE share).",
+          "Hybrid detector: VQC fused with RandomForest on classical features.",
+          "Demo scenarios: normal / tamper / failure for controlled judging."
+        ],
+        "show_here": [
+          "Overview",
+          "Modes",
+          "Analytics (SAFE vs THREAT comparison)"
+        ]
+      },
+      {
+        "id": "quantum_usage",
+        "title": "Basic Quantum Usage",
+        "max_points": 10,
+        "one_liner": "Three quantum-technology tracks in one product: QML, PQC, QSDC simulation.",
+        "evidence": [
+          "QML: PennyLane VQC with 4 qubits, 2 entangling layers, multi-qubit readout.",
+          "PQC: Kyber-class KEM + AES-256-GCM (real Kyber: True).",
+          "QSDC: superdense-style transmission with noise and fidelity in the pipeline.",
+          "Repro: evaluation seed and splits documented (EVAL_RANDOM_SEED, stratified split)."
+        ],
+        "show_here": [
+          "Security (agents + timeline)",
+          "Reports (evidence metrics)"
+        ],
+        "metrics": {
+          "n_qubits": 4,
+          "n_layers": 2,
+          "eval_seed": 42,
+          "hybrid_backend": "rf",
+          "vqc_only": false,
+          "rolling_accuracy": 1.0
+        }
+      },
+      {
+        "id": "working_proof",
+        "title": "Working Proof / Progress",
+        "max_points": 10,
+        "one_liner": "Runnable FastAPI backend + React UI with exports and audit traces.",
+        "evidence": [
+          "Live cycles: 85; auditable trace entries: 85",
+          "Session validation: confusion matrix + accuracy 100.0%",
+          "Exports: benchmark pack (metrics CSV, benchmark.json, evidence.json, cycle_trace.jsonl).",
+          "Offline: python scripts/run_evaluation.py for reproducible results.json.",
+          "Strict demo guard: ON (disclose to judges)"
+        ],
+        "show_here": [
+          "Reports",
+          "Modes (Run cycle)",
+          "export buttons"
+        ],
+        "metrics": {
+          "trace_count": 85,
+          "alert_records": 85,
+          "has_confusion": true
+        }
+      },
+      {
+        "id": "presentation",
+        "title": "Presentation Clarity",
+        "max_points": 10,
+        "one_liner": "Guided flow, Judge Mode, charts, wallboard, theme, shortcuts, branded PDF.",
+        "evidence": [
+          "Cover \u2192 Setup \u2192 Live matches a story arc for demos.",
+          "This tab lists rubric \u2194 evidence; use Presentation mode + Wallboard for distance viewing.",
+          "Keyboard shortcuts (?), dark/light theme, PDF from Reports."
+        ],
+        "show_here": [
+          "Judge Mode",
+          "Wallboard + Presentation toggle"
+        ]
+      }
+    ],
+    "totals": {
+      "max_points": 50,
+      "criteria_count": 5
+    }
+  },
+  "status": {
+    "session_id": "4dc17a3d",
+    "pipeline_state": "READY",
+    "cycles_completed": 85,
+    "scenario_mode": "failure",
+    "strict_demo_mode": true,
+    "agents": {
+      "QMLAgent": {
+        "state": "READY",
+        "metrics": {
+          "accuracy": 1.0,
+          "vqc_accuracy": 0.0,
+          "hybrid_accuracy": 0.0,
+          "predictions_made": 85,
+          "correct_predictions": 85,
+          "rolling_accuracy": 1.0,
+          "guard_corrections": 0,
+          "avg_inference_time": 0.20437688266529758,
+          "strict_demo_mode": true,
+          "hybrid_backend": "rf",
+          "vqc_only": false
+        }
+      },
+      "PQCAgent": {
+        "state": "READY",
+        "metrics": {
+          "encryptions": 41,
+          "decryptions": 0,
+          "avg_encrypt_time": 0.08753246214331648,
+          "using_real_kyber": true,
+          "key_stats": {
+            "trusted_recipients": 1,
+            "rotations": 0,
+            "using_real_kyber": true
+          }
+        }
+      },
+      "QSDCAgent": {
+        "state": "READY",
+        "metrics": {
+          "transmissions": 6,
+          "successful": 6,
+          "avg_fidelity": 0.8854166666666666,
+          "avg_transmission_time": 0.5109169483184814,
+          "channel_quality": "ACCEPTABLE",
+          "coder_stats": {
+            "total_transmissions": 10,
+            "successful": 10,
+            "failed": 0,
+            "success_rate": 1.0,
+            "average_fidelity": 0.90625,
+            "bell_pair_stats": {
+              "pool_size": 50,
+              "pairs_used": 16,
+              "pairs_available": 34
+            }
+          }
+        }
+      },
+      "MonitorAgent": {
+        "state": "READY",
+        "metrics": {
+          "total_cycles": 85,
+          "events_logged": 555,
+          "alerts_recorded": 85
+        }
+      }
+    }
+  },
+  "hybrid_backend": "rf",
+  "vqc_only": false,
+  "path_comparison": {
+    "without_pqc_qsdc": {
+      "label": "Monitor-only (SAFE)",
+      "cycles": 44,
+      "avg_latency_ms": 210.4589451443065
+    },
+    "with_pqc_qsdc": {
+      "label": "Escalation (PQC + QSDC)",
+      "cycles": 41,
+      "avg_latency_ms": 360.15058726799197,
+      "avg_fidelity": 0.12957317073170732,
+      "verification_match_count": 5,
+      "verification_mismatch_count": 36
+    }
+  }
+}
